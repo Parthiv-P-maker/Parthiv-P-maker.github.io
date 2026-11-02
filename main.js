@@ -1,6 +1,13 @@
 import "./sound.js";
 import Lenis from "lenis";
 
+/* ---------- Email: built here so spam bots reading the HTML don't see it ---------- */
+{
+  const addr = ["moc.liamg", "652pvihtrap"].map((x) => x.split("").reverse().join("")).reverse().join("@");
+  document.querySelectorAll("[data-mail]").forEach((a) => { a.href = "mailto:" + addr; });
+  document.querySelectorAll("[data-mail-text]").forEach((el) => { el.textContent = addr; });
+}
+
 const html = document.documentElement;
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const canHover = () => innerWidth > 768;
