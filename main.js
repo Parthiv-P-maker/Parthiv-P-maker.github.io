@@ -303,6 +303,7 @@ updateParallaxX();
 
 /* ---------- Research carousel ---------- */
 const RESEARCH = [
+  /* Street-safety slide hidden for now (Sir asked 2026-12-28). To bring it back, move it out of this comment.
   {
     index: "#01",
     title: "VR Street-Safety Perception Study",
@@ -316,8 +317,46 @@ const RESEARCH = [
     photo: '<img src="images/vr-study.webp" alt="Live heart-rate chart from the Polar H10 strap during a study session" width="759" height="1012">',
     link: "https://github.com/Parthiv-P-maker/DataCollectionProject",
   },
+  */
+  {
+    index: "#01",
+    title: "Milo Studio",
+    meta: "Personal project · Dec 2026 · Python, three.js, Blender, ComfyUI",
+    body: "A Windows app that turns a short typed story into a finished cartoon Short for YouTube. Each line becomes a 1080×1920 scene with rigged 3D characters, voices, captions and music, all made on my own laptop GPU with a custom-trained SDXL art style.",
+    badgeValue: "9:16",
+    badgeCaption: "Story to cartoon Short, made on a laptop",
+    ghost: ["Story", "To", "Cartoon", "Short"],
+    role: "Solo Developer",
+    place: "Milo Studio",
+    photo: "Photo:<br>Milo Studio",
+  },
   {
     index: "#02",
+    title: "Project Hina",
+    meta: "Personal project · Python, Ollama, Qwen2.5-3B",
+    body: "An offline AI desktop assistant. A rule-based parser handles everyday commands and falls back to tool-calling on a local LLM, with embedding-based memory recall, offline speech recognition and 400+ unit tests.",
+    badgeValue: "400+",
+    badgeCaption: "Unit tests keeping Hina honest",
+    ghost: ["An", "AI", "That", "Listens"],
+    role: "Solo Developer",
+    place: "Project Hina",
+    photo: "Photo:<br>Project Hina",
+    link: "https://github.com/Parthiv-P-maker/PROJECT_HINA",
+  },
+  {
+    index: "#03",
+    title: "Reel Maker + IG Autopilot",
+    meta: "Personal project · Nov 2026 – present · Gemini agents, n8n, FFmpeg",
+    body: "An agentic AI pipeline that makes and posts science Reels. AI agents pick topics, write and fact-check scripts and choose pictures; Python renders the reel with voice and word-by-word captions, and n8n posts it to Instagram after I approve it on Telegram.",
+    badgeValue: "AI",
+    badgeCaption: "Agents write, fact-check and post",
+    ghost: ["Reels", "On", "Auto", "Pilot"],
+    role: "Solo Developer",
+    place: "Reel Maker",
+    photo: "Photo:<br>Reel Maker",
+  },
+  {
+    index: "#04",
     title: "Research Intern, Advanced Geometric Computing Lab",
     meta: "IIT Madras · May 2026 – present · Advisor: Prof. Ramanathan Muthuganapathy",
     body: "Built the VR system for Harmony, a team project that makes music from harmony instead of single notes. Movement drives the music and visuals, built in Unreal Engine with OpenXR, MetaSounds and Niagara.",
