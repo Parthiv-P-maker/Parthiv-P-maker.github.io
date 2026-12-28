@@ -328,7 +328,7 @@ const RESEARCH = [
     ghost: ["Story", "To", "Cartoon", "Short"],
     role: "Solo Developer",
     place: "Milo Studio",
-    photo: "Photo:<br>Milo Studio",
+    photo: '<img src="images/milo.webp" alt="Milo Studio home page with Milo standing in a lantern-lit autumn street at night" width="759" height="1012">',
   },
   {
     index: "#02",
@@ -340,7 +340,7 @@ const RESEARCH = [
     ghost: ["An", "AI", "That", "Listens"],
     role: "Solo Developer",
     place: "Project Hina",
-    photo: "Photo:<br>Project Hina",
+    photo: '<img src="images/hina.webp" alt="Project Hina assistant screen with its glowing cyan core" width="759" height="1012">',
     link: "https://github.com/Parthiv-P-maker/PROJECT_HINA",
   },
   {
@@ -353,7 +353,7 @@ const RESEARCH = [
     ghost: ["Reels", "On", "Auto", "Pilot"],
     role: "Solo Developer",
     place: "Reel Maker",
-    photo: "Photo:<br>Reel Maker",
+    photo: '<img src="images/reel-maker.webp" alt="Reel Maker editor showing a reel about the oldest living land animal" width="759" height="1012">',
   },
   {
     index: "#04",
@@ -365,7 +365,7 @@ const RESEARCH = [
     ghost: ["Music", "You", "Move", "Through"],
     role: "Research Intern",
     place: "AGCL, IIT Madras",
-    photo: "Photo:<br>Harmony in VR",
+    photo: "", // no picture card for Harmony (Sir asked 2026-12-28)
   },
 ];
 const research = document.getElementById("research");
@@ -386,6 +386,7 @@ function renderResearch(i, animate) {
   setR("role", r.role);
   setR("place", r.place);
   rPhoto.innerHTML = r.photo;
+  research.querySelector(".research__card").style.display = r.photo ? "" : "none";
   ghostSpans.forEach((s, j) => { s.textContent = r.ghost[j]; });
   research.querySelector(".ghost").setAttribute("aria-label", r.ghost.join(" "));
   rDots.querySelectorAll("button").forEach((b, j) => b.setAttribute("aria-current", j === i ? "true" : "false"));
